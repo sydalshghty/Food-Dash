@@ -1,0 +1,45 @@
+.header-departament .container ul li a{
+    transition: color 0.5s ease;
+}
+.header-departament .container ul li .active{
+    color: #2A2A2A;
+}
+.header-departament .container ul li .active:hover{
+    color: #FF6000;
+}
+@media (max-width: 1600px){
+    .header-departament .container .col-search-cart .col-search,
+    .header-departament .container .col-search-cart .col-cart{
+        width: 45px;
+        height: 45px;
+    }
+}
+@media (max-width: 1200px){
+    .header-departament .container ul li a{
+        font-size: 18px;
+    }
+    .header-departament .container .col-search-cart .col-search{
+        display: none;
+    }
+    .header-departament .container ul li:last-child{
+        display: none;
+    }
+}
+@media (max-width: 992px){
+    .header-departament .container .col-search-cart .col-search,
+    .header-departament .container .col-search-cart .col-cart,
+    .header-departament .container .col-search-cart .col-bars{
+        width: 40px;
+        height: 40px;
+        position: relative;
+        z-index: 1;
+    }
+}
+@media (max-width: 768px){
+    .header-departament .container ul{
+        display: none;
+    }
+    .header-departament .container .col-search-cart .col-bars{
+        opacity: 1;
+    }
+}
